@@ -2,87 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>CV | Dr. Sayan Majumder</title>
+<title>Curriculum Vitae | Dr. Sayan Majumder</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
-<style>
-body{
-margin:0;
-font-family:'Inter', sans-serif;
-background:#f4f6f9;
-color:#222;
-line-height:1.75;
-}
-
-h1,h2{
-font-family:'Playfair Display', serif;
-}
-
-nav{
-text-align:center;
-padding:20px;
-background:white;
-border-bottom:1px solid #ddd;
-}
-
-nav a{
-margin:0 15px;
-color:#003366;
-text-decoration:none;
-font-weight:500;
-}
-
-.container{
-max-width:950px;
-margin:auto;
-padding:40px 20px;
-}
-
-iframe{
-width:100%;
-height:900px;
-border:1px solid #ddd;
-border-radius:6px;
-background:white;
-}
-
-.download{
-margin:15px 0 25px;
-}
-</style>
+<meta name="description" content="Curriculum vitae of Dr. Sayan Majumder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Noto+Sans+Bengali:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<nav>
+<header class="hero small">
+<canvas id="heat" aria-hidden="true"></canvas>
+<nav aria-label="Main">
 <a href="index.html">Home</a>
 <a href="publications.html">Publications</a>
 <a href="research.html">Research</a>
-<a href="cv.html">CV</a>
+<a href="cv.html" aria-current="page">CV</a>
 <a href="beyond.html">Beyond Academics</a>
 </nav>
-
-<div class="container">
-
+<div class="intro">
 <h1>Curriculum Vitae</h1>
+</div>
+</header>
 
+<main>
+<section class="section cv">
+<div class="body">
 <p>
 My research focuses on thermal sciences, electronic cooling,
 battery thermal management, and physics-based battery modelling.
 My doctoral work at IIT Madras combined experimental and numerical
 approaches for hybrid cooling systems for electronics and Li-ion batteries.
 </p>
-
-<div class="download">
-<a href="Sayan_CV.pdf" target="_blank"><strong>Download CV (PDF)</strong></a>
+<p><a class="button" href="Sayan_CV.pdf" target="_blank">Download CV (PDF)</a></p>
 </div>
+</section>
 
-<!-- Embedded PDF -->
-<iframe src="Sayan_CV.pdf"></iframe>
+<iframe src="Sayan_CV.pdf" title="CV of Dr. Sayan Majumder"></iframe>
+</main>
 
+<footer>
+<div class="links">
+<a class="orcid" href="https://orcid.org/0009-0007-9115-4847" target="_blank" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg>ORCID</a>
+<a href="https://scholar.google.com/citations?user=EoIZKLAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+<a href="https://www.linkedin.com/in/sayan-majumder-phd-a761b7138/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/sayanmech" target="_blank" rel="noopener">GitHub</a>
 </div>
+<p>© 2026 Dr. Sayan Majumder</p>
+</footer>
 
+<script src="heat.js"></script>
 </body>
 </html>

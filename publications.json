@@ -1,0 +1,86 @@
+{
+  "last_checked": "2027-01-01",
+  "publications": [
+    {
+      "kind": "conference",
+      "year": 2026,
+      "authors": "Majumder, S.",
+      "title": "Experimental Study of Multiwalled Carbon Nanotubes and Docosane-based Heat Sink",
+      "venue": "International Conference on Emerging Trends in Multidisciplinary Research for Sustainable Future 2026",
+      "details": "Tezpur University, India",
+      "doi": ""
+    },
+    {
+      "kind": "conference",
+      "year": 2026,
+      "authors": "Majumder, S.",
+      "title": "Topology Optimization of Phase Change Material Heat Sinks for Enhanced System-on-Chip Thermal Management",
+      "venue": "International Conference on Emerging Trends in Multidisciplinary Research for Sustainable Future 2026",
+      "details": "Tezpur University, India",
+      "doi": ""
+    },
+    {
+      "kind": "preprint",
+      "year": 2026,
+      "authors": "Majumder, S.",
+      "title": "AI-Enabled Immersion Cooling for Data Centres and Batteries: Critical Review and Roadmap from Thermo-Fluid Design to Safe Control",
+      "venue": "Preprints.org",
+      "details": "",
+      "doi": "10.20944/preprints202612.2305.v1"
+    },
+    {
+      "kind": "preprint",
+      "year": 2026,
+      "authors": "Majumder, S.",
+      "title": "Cell Reuse and Fixture Noise Limit Capacity-Variation Estimation in Parallel Lithium-Ion Modules",
+      "venue": "SSRN",
+      "details": "",
+      "doi": "10.2139/ssrn.7764219"
+    },
+    {
+      "kind": "journal",
+      "year": 2025,
+      "authors": "Majumder, S., Akula, R., & Balaji, C.",
+      "title": "Thermal management of electronics under cyclic heat loads using graphite-assisted heat sink",
+      "venue": "Heat Transfer Engineering",
+      "details": "46(18), 1671–1688",
+      "doi": "10.1080/01457632.2024.2392077"
+    },
+    {
+      "kind": "journal",
+      "year": 2024,
+      "authors": "Vasista, K. N., Majumder, S., Rangarajan, S., & Balaji, C.",
+      "title": "Double layered wavy surface based minichannel cold plate for thermal management of high powered electronics subjected to power surges",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "details": "159, 108161",
+      "doi": "10.1016/j.icheatmasstransfer.2024.108161"
+    },
+    {
+      "kind": "journal",
+      "year": 2024,
+      "authors": "Majumder, S., Akula, R., Vennela, B. S., & Balaji, C.",
+      "title": "Design of thermal management system for a battery pack with malfunctioning battery: a numerical parametric study",
+      "venue": "Journal of Physics: Conference Series",
+      "details": "2766(1), 012049",
+      "doi": "10.1088/1742-6596/2766/1/012049"
+    },
+    {
+      "kind": "conference",
+      "year": 2024,
+      "authors": "Vasista, K. N., Majumder, S., & Balaji, C.",
+      "title": "Thermal management of high heat flux electronics subjected to power surge using a double layered wavy minichannel",
+      "venue": "Proceedings of the 27th National and 5th International ISHMT-ASTFE Heat and Mass Transfer Conference",
+      "details": "IIT Patna, India",
+      "doi": "10.1615/ihmtc-2023.1900"
+    },
+    {
+      "kind": "conference",
+      "year": 2023,
+      "authors": "Majumder, S., Akula, R., & Balaji, C.",
+      "title": "Thermal management of electronics working on cyclic heat loads: An experimental study",
+      "venue": "International Heat Transfer Conference (IHTC) Digital Library",
+      "details": "",
+      "doi": "10.1615/ihtc17.420-90"
+    }
+  ]
+}

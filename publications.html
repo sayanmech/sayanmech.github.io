@@ -4,169 +4,138 @@
 <meta charset="UTF-8">
 <title>Publications | Dr. Sayan Majumder</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
-<style>
-body{
-margin:0;
-font-family:'Inter', sans-serif;
-background:#f4f6f9;
-color:#222;
-line-height:1.75;
-}
-
-h1,h2{
-font-family:'Playfair Display', serif;
-}
-
-nav{
-text-align:center;
-padding:20px;
-background:white;
-border-bottom:1px solid #ddd;
-}
-
-nav a{
-margin:0 15px;
-color:#003366;
-text-decoration:none;
-font-weight:500;
-}
-
-.container{
-max-width:950px;
-margin:auto;
-padding:40px 20px;
-}
-
-.section{
-margin-top:35px;
-}
-
-.section h2{
-border-bottom:2px solid #e0e0e0;
-padding-bottom:6px;
-}
-
-.pub{
-margin:14px 0;
-}
-
-.award-img{
-margin-top:15px;
-text-align:center;
-}
-
-.award-img img{
-width:100%;
-max-width:500px;
-border-radius:6px;
-border:1px solid #ddd;
-}
-
-footer{
-text-align:center;
-padding:20px;
-background:white;
-border-top:1px solid #ddd;
-margin-top:40px;
-}
-</style>
+<meta name="description" content="Journal articles, conference papers and preprints by Dr. Sayan Majumder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Noto+Sans+Bengali:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<nav>
+<header class="hero small">
+<canvas id="heat" aria-hidden="true"></canvas>
+<nav aria-label="Main">
 <a href="index.html">Home</a>
-<a href="publications.html">Publications</a>
+<a href="publications.html" aria-current="page">Publications</a>
 <a href="research.html">Research</a>
 <a href="cv.html">CV</a>
 <a href="beyond.html">Beyond Academics</a>
 </nav>
-
-<div class="container">
-
+<div class="intro">
 <h1>Publications</h1>
-
-<p>
+<p class="lead">
 Full publication list available on
-<a href="https://scholar.google.com/citations?user=EoIZKLAAAAAJ&hl=en" target="_blank">
-Google Scholar
-</a>.
+<a href="https://scholar.google.com/citations?user=EoIZKLAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.
 </p>
+</div>
+</header>
 
-<div class="section">
+<main>
+<!-- PUBS:START (filled in by scripts/update_publications.py) -->
+<section class="section">
 <h2>Journal Articles</h2>
-
-<div class="pub">
-Majumder, S., Akula, R., &amp; Balaji, C. (2025).
-<strong>Thermal management of electronics under cyclic heat loads using graphite-assisted heat sink.</strong>
-<em>Heat Transfer Engineering</em>, 46(18), 1671–1688.
+<div class="body">
+<ol class="rows">
+<li>
+<span class="when">2025</span>
+<h3><a href="https://doi.org/10.1080/01457632.2024.2392077" target="_blank" rel="noopener">Thermal management of electronics under cyclic heat loads using graphite-assisted heat sink</a></h3>
+<p>Majumder, S., Akula, R., &amp; Balaji, C.<br><em>Heat Transfer Engineering</em>, 46(18), 1671–1688</p>
+</li>
+<li>
+<span class="when">2024</span>
+<h3><a href="https://doi.org/10.1016/j.icheatmasstransfer.2024.108161" target="_blank" rel="noopener">Double layered wavy surface based minichannel cold plate for thermal management of high powered electronics subjected to power surges</a></h3>
+<p>Vasista, K. N., Majumder, S., Rangarajan, S., &amp; Balaji, C.<br><em>International Communications in Heat and Mass Transfer</em>, 159, 108161</p>
+</li>
+<li>
+<span class="when">2024</span>
+<h3><a href="https://doi.org/10.1088/1742-6596/2766/1/012049" target="_blank" rel="noopener">Design of thermal management system for a battery pack with malfunctioning battery: a numerical parametric study</a></h3>
+<p>Majumder, S., Akula, R., Vennela, B. S., &amp; Balaji, C.<br><em>Journal of Physics: Conference Series</em>, 2766(1), 012049</p>
+</li>
+</ol>
 </div>
+</section>
 
-<div class="pub">
-Vasista, K. N., Majumder, S., Rangarajan, S., &amp; Balaji, C. (2024).
-<strong>Double layered wavy surface based minichannel cold plate for thermal management of high powered electronics subjected to power surges.</strong>
-<em>International Communications in Heat and Mass Transfer</em>, 159, 108161.
-</div>
-
-<div class="pub">
-Majumder, S., Akula, R., Vennela, B. S., &amp; Balaji, C. (2024).
-<strong>Design of thermal management system for a battery pack with malfunctioning battery: a numerical parametric study.</strong>
-<em>Journal of Physics: Conference Series</em>, 2766(1), 012049.
-</div>
-
-</div>
-
-<div class="section">
+<section class="section">
 <h2>Conference Papers</h2>
-
-<div class="pub">
-Vasista, K. N., Majumder, S., &amp; Balaji, C. (2024).
-<strong>Thermal management of high heat flux electronics subjected to power surge using a double layered wavy minichannel.</strong>
-In <em>Proceedings of the 27th National and 5th International ISHMT-ASTFE Heat and Mass Transfer Conference</em>, IIT Patna, India.
+<div class="body">
+<ol class="rows">
+<li>
+<span class="when">2026</span>
+<h3>Experimental Study of Multiwalled Carbon Nanotubes and Docosane-based Heat Sink</h3>
+<p>Majumder, S.<br><em>International Conference on Emerging Trends in Multidisciplinary Research for Sustainable Future 2026</em>, Tezpur University, India</p>
+</li>
+<li>
+<span class="when">2026</span>
+<h3>Topology Optimization of Phase Change Material Heat Sinks for Enhanced System-on-Chip Thermal Management</h3>
+<p>Majumder, S.<br><em>International Conference on Emerging Trends in Multidisciplinary Research for Sustainable Future 2026</em>, Tezpur University, India</p>
+</li>
+<li>
+<span class="when">2024</span>
+<h3><a href="https://doi.org/10.1615/ihmtc-2023.1900" target="_blank" rel="noopener">Thermal management of high heat flux electronics subjected to power surge using a double layered wavy minichannel</a></h3>
+<p>Vasista, K. N., Majumder, S., &amp; Balaji, C.<br><em>Proceedings of the 27th National and 5th International ISHMT-ASTFE Heat and Mass Transfer Conference</em>, IIT Patna, India</p>
+</li>
+<li>
+<span class="when">2023</span>
+<h3><a href="https://doi.org/10.1615/ihtc17.420-90" target="_blank" rel="noopener">Thermal management of electronics working on cyclic heat loads: An experimental study</a></h3>
+<p>Majumder, S., Akula, R., &amp; Balaji, C.<br><em>International Heat Transfer Conference (IHTC) Digital Library</em></p>
+</li>
+</ol>
 </div>
+</section>
 
-<div class="pub">
-Majumder, S., Akula, R., &amp; Balaji, C. (2023).
-<strong>Thermal management of electronics working on cyclic heat loads: An experimental study.</strong>
-In <em>International Heat Transfer Conference (IHTC) Digital Library</em>.
+<section class="section">
+<h2>Preprints</h2>
+<div class="body">
+<ol class="rows">
+<li>
+<span class="when">2026</span>
+<h3><a href="https://doi.org/10.20944/preprints202612.2305.v1" target="_blank" rel="noopener">AI-Enabled Immersion Cooling for Data Centres and Batteries: Critical Review and Roadmap from Thermo-Fluid Design to Safe Control</a></h3>
+<p>Majumder, S.<br><em>Preprints.org</em></p>
+</li>
+<li>
+<span class="when">2026</span>
+<h3><a href="https://doi.org/10.2139/ssrn.7764219" target="_blank" rel="noopener">Cell Reuse and Fixture Noise Limit Capacity-Variation Estimation in Parallel Lithium-Ion Modules</a></h3>
+<p>Majumder, S.<br><em>SSRN</em></p>
+</li>
+</ol>
 </div>
+</section>
 
-<div class="pub">
-Majumder, S. (2026).
-<strong>Experimental Study of Multiwalled Carbon Nanotubes and Docosane-based Heat Sink.</strong>
-In <em>International Conference on Emerging Trends in Multidisciplinary Research for Sustainable Future 2026</em>, Tezpur University, India.
+<section class="section">
+<div class="body">
+<p class="note">List last checked against ORCID and Crossref on 1 January 2027.</p>
 </div>
+</section>
 
-<div class="pub">
-Majumder, S. (2026).
-<strong>Topology Optimization of Phase Change Material Heat Sinks for Enhanced System-on-Chip Thermal Management.</strong>
-In <em>International Conference on Emerging Trends in Multidisciplinary Research for Sustainable Future 2026</em>, Tezpur University, India.
-</div>
+<!-- PUBS:END -->
 
-</div>
-
-<div class="section">
+<section class="section">
 <h2>Recognition</h2>
-
+<div class="body">
 <p>
 Awarded <strong>Best Poster Presentation</strong> at ICETMSF-2026,
 Tezpur University.
 </p>
 
 <div class="award-img">
-<img src="poster_award.jpg" alt="Best Poster Award">
+<img loading="lazy" src="poster_award-web.jpg" alt="Best Poster Award">
 </div>
+</div>
+</section>
 
-</div>
-
-</div>
+</main>
 
 <footer>
-© 2026 Dr. Sayan Majumder
+<div class="links">
+<a class="orcid" href="https://orcid.org/0009-0007-9115-4847" target="_blank" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg>ORCID</a>
+<a href="https://scholar.google.com/citations?user=EoIZKLAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+<a href="https://www.linkedin.com/in/sayan-majumder-phd-a761b7138/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/sayanmech" target="_blank" rel="noopener">GitHub</a>
+</div>
+<p>© 2026 Dr. Sayan Majumder</p>
 </footer>
 
+<script src="heat.js"></script>
 </body>
 </html>

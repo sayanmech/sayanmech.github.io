@@ -1,0 +1,53 @@
+/* Shared style for every page */
+*{box-sizing:border-box}
+body{margin:0;font:400 17px/1.65 Archivo,sans-serif;color:#ecdfe8;background:#06040f;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
+img{display:block;max-width:100%}
+h1,h2,h3{text-wrap:balance}
+a{color:#fac08a;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{color:#fff}
+a:focus-visible{outline:2px solid #fac08a;outline-offset:3px}
+
+/* Top banner with the temperature-surface drawing (heat.js) */
+.hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:space-between;gap:60px;padding:26px clamp(22px,5vw,76px) 54px;overflow:hidden}
+.hero.small{min-height:330px;padding-bottom:36px}
+#heat{position:absolute;inset:0;width:100%;height:100%}
+.hero>*:not(canvas){position:relative}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;font-weight:500;align-self:flex-start;background:#06040fd9;padding:8px 16px;margin-left:-16px}
+nav a{color:#ecdfe8;text-decoration:none}nav a:hover{text-decoration:underline}
+nav a[aria-current]{color:#fac08a}
+.intro{max-width:560px}
+h1{font-size:clamp(44px,6.4vw,84px);font-weight:700;font-stretch:88%;line-height:1;letter-spacing:-.02em;color:#fff}
+.small h1{font-size:clamp(40px,5vw,64px)}
+.native-name{font:600 22px/1.5 "Noto Sans Bengali",sans-serif;color:#fac08a;margin:16px 0}
+.incoming{margin-top:16px;padding-left:14px;border-left:3px solid #fa9e5a}
+
+/* Sections: heading on the left, content on the right */
+main,footer{max-width:1120px;margin:auto;padding-inline:clamp(22px,5vw,48px)}
+.section{display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;padding-block:48px;border-bottom:1px solid #35223d}
+.section:last-child{border:0}
+.body{grid-column:2}.body>*+*{margin-top:18px}
+h2{font-size:25px;font-weight:600;line-height:1.2;color:#fa9e5a}
+h3{font-size:19px;font-weight:600;line-height:1.35;color:#fff}
+strong{color:#fff;font-weight:600}
+.hero .profile-img{position:absolute;right:0;top:0;width:36%;height:100%;object-fit:cover;object-position:42% 55%}
+.rows li+li{margin-top:24px}.rows p{color:#cdbccb;font-size:16px}
+.when{display:block;color:#c9a9c4;font-size:15px;font-variant-numeric:tabular-nums}
+.rows h3 a{color:#fff;text-decoration:none}.rows h3 a:hover{text-decoration:underline}
+.skills{display:flex;flex-wrap:wrap;gap:6px 24px}
+.links{display:flex;flex-wrap:wrap;gap:6px 22px}
+.orcid{display:inline-flex;align-items:center;gap:7px}.orcid svg{width:18px;height:18px;flex:none}
+.note{color:#c9a9c4;font-size:15px}
+.photo-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}.photo-row img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.award-img img{width:100%;max-width:560px;height:auto}
+.button{display:inline-block;background:#fa9e5a;color:#1a0d1c;font-weight:600;padding:10px 20px;text-decoration:none}.button:hover{background:#fff;color:#1a0d1c}
+iframe{width:100%;height:850px;border:0;background:#fff}
+footer{padding-block:30px;color:#c9a9c4}footer p{margin-top:14px}
+
+@media(max-width:820px){
+.section{grid-template-columns:minmax(0,1fr);gap:16px;padding-block:36px}.body{grid-column:1}
+.hero:not(.small){padding-bottom:0}
+.hero .profile-img{position:relative;width:calc(100% + 44px);max-width:none;height:auto;margin:-20px -22px 0;aspect-ratio:1;object-position:40% 62%}
+.photo-row{grid-template-columns:1fr}iframe{height:520px}
+}
+.cv{border:0}.cv .body{grid-column:1/-1;max-width:44em}
+.lead{margin-top:16px}
