@@ -18,7 +18,7 @@ nav a[aria-current]{color:#fac08a}
 .intro{max-width:560px}
 h1{font-size:clamp(44px,6.4vw,84px);font-weight:700;font-stretch:88%;line-height:1;letter-spacing:-.02em;color:#fff}
 .small h1{font-size:clamp(40px,5vw,64px)}
-.native-name{font:600 22px/1.5 "Noto Sans Bengali",sans-serif;color:#fac08a;margin:16px 0}
+.phonetic{font-size:20px;font-weight:500;line-height:1.5;color:#fac08a;margin:16px 0}
 .incoming{margin-top:16px;padding-left:14px;border-left:3px solid #fa9e5a}
 
 /* Sections: heading on the left, content on the right */
